@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>03 — Capstone Project: Sonar Algorithm</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --cyan: #00e5ff;
+      --orange: #f7820d;
+      --dark-bg: #1e1e2e;
+      --white: #ffffff;
+      --light-gray: #ccccdd;
+      --font: 'Segoe UI', Arial, sans-serif;
+    }
+
+    html { scroll-behavior: smooth; }
+    body { font-family: var(--font); background: var(--dark-bg); color: var(--white); min-height: 100vh; }
+
+    nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 20px 48px;
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+    }
+    .nav-home { color: var(--white); text-decoration: none; font-size: 0.85rem; letter-spacing: 0.08em; opacity: 0.7; transition: opacity 0.2s; }
+    .nav-home:hover { opacity: 1; }
+    .nav-links { display: flex; gap: 12px; }
+    .nav-links a { color: var(--white); text-decoration: none; font-size: 0.82rem; letter-spacing: 0.06em; border: 1px solid rgba(255,255,255,0.3); padding: 5px 18px; border-radius: 2px; transition: background 0.2s; }
+    .nav-links a:hover { background: rgba(255,255,255,0.1); }
+
+    .project-header {
+      padding: 52px 48px 32px;
+      display: flex;
+      align-items: flex-start;
+      gap: 28px;
+      border-bottom: 1px solid rgba(255,255,255,0.12);
+      max-width: 1100px;
+    }
+    .project-num { font-size: 4rem; font-weight: 900; color: var(--cyan); line-height: 1; min-width: 90px; }
+    .project-title { font-size: clamp(1.4rem, 3vw, 2.1rem); font-weight: 600; color: var(--white); line-height: 1.2; padding-top: 8px; }
+
+    .project-body { padding: 48px 48px 80px; max-width: 1000px; }
+
+    .lead { font-size: 1.05rem; font-weight: 700; color: var(--white); line-height: 1.6; margin-bottom: 20px; }
+    .body-text { font-size: 0.92rem; color: var(--light-gray); line-height: 1.7; margin-bottom: 14px; }
+
+    .meta-grid {
+      display: grid;
+      grid-template-columns: 120px 1fr;
+      gap: 10px 24px;
+      margin-bottom: 32px;
+      font-size: 0.88rem;
+    }
+    .meta-label { color: var(--orange); font-weight: 600; }
+    .meta-value { color: var(--light-gray); }
+
+    .image-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 28px;
+      margin-top: 40px;
+    }
+    @media (max-width: 620px) { .image-grid { grid-template-columns: 1fr; } }
+
+    .image-card {
+      background: rgba(255,255,255,0.04);
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 4px;
+      overflow: hidden;
+    }
+    .image-caption { padding: 10px 14px; font-size: 0.8rem; font-style: italic; color: rgba(255,255,255,0.55); text-align: center; }
+
+    .project-nav {
+      display: flex;
+      justify-content: space-between;
+      padding: 32px 48px;
+      border-top: 1px solid rgba(255,255,255,0.08);
+      margin-top: 20px;
+    }
+    .project-nav a { color: var(--cyan); text-decoration: none; font-size: 0.85rem; letter-spacing: 0.04em; opacity: 0.8; transition: opacity 0.2s; }
+    .project-nav a:hover { opacity: 1; }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a class="nav-home" href="index.html">← Anya Pedersen / Portfolio</a>
+    <div class="nav-links">
+      <a href="index.html#projects">Projects</a>
+      <a href="index.html#about">About</a>
+    </div>
+  </nav>
+
+  <div class="project-header">
+    <span class="project-num">03</span>
+    <h1 class="project-title">Capstone Project: Sonar Algorithm</h1>
+  </div>
+
+  <div class="project-body">
+
+    <div class="meta-grid">
+      <span class="meta-label">Client</span>
+      <span class="meta-value">Toronto and Region Conservation Authority (TRCA)</span>
+      <span class="meta-label">Opportunity</span>
+      <span class="meta-value">Develop and open-source an algorithm from raw sonar data to predict the hardness of the pond bottom</span>
+      <span class="meta-label">Outcome</span>
+      <span class="meta-value">Algorithm successfully developed and delivered</span>
+    </div>
+
+    <p class="lead">
+      Developed an algorithm to determine the hardness of a pond bottom based on the shape of the reflected sonar pressure wave.
+    </p>
+    <p class="body-text">
+      Working with raw sonar data collected from field equipment, the algorithm analyses the reflected pressure waveform to classify substrate hardness — providing a non-invasive method for mapping pond-bottom composition.
+    </p>
+    <p class="body-text">
+      Collected data was visualised spatially using QGIS, producing georeferenced maps of the surveyed area. The algorithm and associated codebase were open-sourced for use by TRCA and future contributors.
+    </p>
+
+    <div class="image-grid">
+      <div class="image-card">
+        <div style="background:#12121e; height:220px; display:flex; align-items:center; justify-content:center;">
+          <span style="color:rgba(255,255,255,0.2); font-size:0.8rem; font-style:italic;">Sonar collection setup photo</span>
+        </div>
+        <p class="image-caption">Sonar Data Collection Set-Up</p>
+      </div>
+      <div class="image-card">
+        <div style="background:#0a1a12; height:220px; display:flex; align-items:center; justify-content:center;">
+          <span style="color:rgba(255,255,255,0.2); font-size:0.8rem; font-style:italic;">QGIS mapped data</span>
+        </div>
+        <p class="image-caption">QGIS – Mapped Data</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="project-nav">
+    <a href="project-02.html">← 02 — Thin Film Product Testing</a>
+    <a href="project-04.html">04 — PID Controller Design →</a>
+  </div>
+
+</body>
+</html>

@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>04 — PID Controller Design for PCB Buck Converter</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --cyan: #00e5ff;
+      --orange: #f7820d;
+      --dark-bg: #1e1e2e;
+      --white: #ffffff;
+      --light-gray: #ccccdd;
+      --font: 'Segoe UI', Arial, sans-serif;
+    }
+
+    html { scroll-behavior: smooth; }
+    body { font-family: var(--font); background: var(--dark-bg); color: var(--white); min-height: 100vh; }
+
+    nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 20px 48px;
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+    }
+    .nav-home { color: var(--white); text-decoration: none; font-size: 0.85rem; letter-spacing: 0.08em; opacity: 0.7; transition: opacity 0.2s; }
+    .nav-home:hover { opacity: 1; }
+    .nav-links { display: flex; gap: 12px; }
+    .nav-links a { color: var(--white); text-decoration: none; font-size: 0.82rem; letter-spacing: 0.06em; border: 1px solid rgba(255,255,255,0.3); padding: 5px 18px; border-radius: 2px; transition: background 0.2s; }
+    .nav-links a:hover { background: rgba(255,255,255,0.1); }
+
+    .project-header {
+      padding: 52px 48px 32px;
+      display: flex;
+      align-items: flex-start;
+      gap: 28px;
+      border-bottom: 1px solid rgba(255,255,255,0.12);
+      max-width: 1100px;
+    }
+    .project-num { font-size: 4rem; font-weight: 900; color: var(--cyan); line-height: 1; min-width: 90px; }
+    .project-title { font-size: clamp(1.4rem, 3vw, 2.1rem); font-weight: 600; color: var(--white); line-height: 1.2; padding-top: 8px; }
+
+    .project-body { padding: 48px 48px 80px; max-width: 1000px; }
+
+    .lead { font-size: 1.05rem; font-weight: 700; color: var(--white); line-height: 1.6; margin-bottom: 20px; }
+    .body-text { font-size: 0.92rem; color: var(--light-gray); line-height: 1.7; margin-bottom: 14px; }
+
+    .specs {
+      margin: 28px 0;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .spec-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+      font-size: 0.9rem;
+    }
+    .spec-dot {
+      width: 6px; height: 6px;
+      border-radius: 50%;
+      background: var(--cyan);
+      margin-top: 7px;
+      flex-shrink: 0;
+    }
+    .spec-text { color: var(--light-gray); line-height: 1.5; }
+
+    .image-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 28px;
+      margin-top: 40px;
+    }
+    @media (max-width: 620px) { .image-grid { grid-template-columns: 1fr; } }
+
+    .image-card {
+      background: rgba(255,255,255,0.04);
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 4px;
+      overflow: hidden;
+    }
+    .image-caption { padding: 10px 14px; font-size: 0.8rem; font-style: italic; color: rgba(255,255,255,0.55); text-align: center; }
+
+    .project-nav {
+      display: flex;
+      justify-content: space-between;
+      padding: 32px 48px;
+      border-top: 1px solid rgba(255,255,255,0.08);
+      margin-top: 20px;
+    }
+    .project-nav a { color: var(--cyan); text-decoration: none; font-size: 0.85rem; letter-spacing: 0.04em; opacity: 0.8; transition: opacity 0.2s; }
+    .project-nav a:hover { opacity: 1; }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a class="nav-home" href="index.html">← Anya Pedersen / Portfolio</a>
+    <div class="nav-links">
+      <a href="index.html#projects">Projects</a>
+      <a href="index.html#about">About</a>
+    </div>
+  </nav>
+
+  <div class="project-header">
+    <span class="project-num">04</span>
+    <h1 class="project-title">PID Controller Design for PCB Buck Converter</h1>
+  </div>
+
+  <div class="project-body">
+    <p class="lead">
+      Designed and tested a PID controller for a PCB Buck and Boost Converter.
+    </p>
+    <p class="body-text">
+      The project involved deriving the control loop model for a switching power converter and implementing a PID controller to regulate output voltage under varying load conditions.
+    </p>
+
+    <div class="specs">
+      <div class="spec-item">
+        <span class="spec-dot"></span>
+        <span class="spec-text">Testing performed using an electronic power source, oscilloscope, and variable load to characterise converter behaviour.</span>
+      </div>
+      <div class="spec-item">
+        <span class="spec-dot"></span>
+        <span class="spec-text">Analysis conducted for non-continuous conduction mode (NCM) with diode switches, covering the operating region relevant to light-load efficiency.</span>
+      </div>
+      <div class="spec-item">
+        <span class="spec-dot"></span>
+        <span class="spec-text">PID parameters tuned to achieve stable transient response and minimal steady-state error across the load range.</span>
+      </div>
+    </div>
+
+    <div class="image-grid">
+      <div class="image-card">
+        <div style="background:#12121e; height:220px; display:flex; align-items:center; justify-content:center;">
+          <span style="color:rgba(255,255,255,0.2); font-size:0.8rem; font-style:italic;">PCB Buck Converter photo</span>
+        </div>
+        <p class="image-caption">PCB Buck &amp; Boost Converter</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="project-nav">
+    <a href="project-03.html">← 03 — Capstone Project: Sonar Algorithm</a>
+    <a href="index.html#projects">Back to Projects ↑</a>
+  </div>
+
+</body>
+</html>
