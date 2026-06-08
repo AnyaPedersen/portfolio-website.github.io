@@ -283,7 +283,54 @@ nav a:hover {
 
 .social-btn svg { width: 16px; height: 16px; fill: currentColor; }
 
-/* ── PROJECT DETAIL CARDS (optional expand) ── */
+/* ── COURSE WORK ── */
+#coursework {
+  background: var(--dark-bg);
+  padding: 80px 10vw;
+}
+
+/* ── WRITING ── */
+#writing {
+  background: var(--charcoal-bg);
+  padding: 80px 10vw;
+}
+
+.list-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 28px;
+  max-width: 660px;
+}
+
+.list-item h3 {
+  font-size: clamp(1rem, 2.2vw, 1.15rem);
+  font-weight: 700;
+  color: var(--white);
+  line-height: 1.3;
+}
+
+.list-item p {
+  margin-top: 6px;
+  font-size: 0.88rem;
+  color: rgba(255,255,255,0.7);
+  line-height: 1.55;
+}
+
+.list-item a {
+  display: inline-block;
+  margin-top: 8px;
+  font-size: 0.82rem;
+  color: var(--cyan);
+  text-decoration: none;
+  letter-spacing: 0.04em;
+}
+
+.list-item a:hover { text-decoration: underline; }
+
+/* ── SECTION COLOR OVERRIDES ── */
 #projects .section-title::before { color: var(--orange); }
+#coursework .section-title::before { color: var(--cyan); }
+#coursework .section-label { color: var(--cyan); }
+#writing .section-title::before { color: var(--orange); }
 #about .section-title::before { color: var(--cyan); }
 #about .section-label { color: var(--cyan); }
