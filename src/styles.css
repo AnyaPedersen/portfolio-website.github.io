@@ -30,8 +30,8 @@ nav .name { color: rgba(255,255,255,0.5); font-weight: 700; font-size: 0.88rem; 
 
 /* MAIN */
 main { max-width: 1000px; margin: 0 auto; padding: 0 3rem 4rem; flex: 1; width: 100%; }
-.content-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: start; }
-.content-grid.full { grid-template-columns: 1fr; }
+.content-grid { display: flex; flex-direction: column; gap: 2rem; }
+.content-grid.full { }
 .lead { font-size: 1rem; font-weight: 700; line-height: 1.65; margin-bottom: 1rem; }
 .body-text { font-size: 0.95rem; font-weight: 400; line-height: 1.65; opacity: 0.85; margin-bottom: 0.8rem; }
 .section-heading { font-family: 'Barlow Condensed', sans-serif; font-size: 1rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: #00d4e8; margin: 1.8rem 0 0.7rem; }
@@ -54,8 +54,10 @@ main { max-width: 1000px; margin: 0 auto; padding: 0 3rem 4rem; flex: 1; width: 
   background: #1e1e1e;
   border: 1px solid rgba(255,255,255,0.1);
   border-radius: 6px;
-  padding: 2rem;
-  width: 500px;
+  width: 100%;
+  max-width: 500px;
+  display: block;
+  margin: 0 auto;
 }
 .img-caption { font-style: italic; font-weight: 700; font-size: 0.85rem; opacity: 0.6; text-align: center; margin-top: 0.5rem; }
 
