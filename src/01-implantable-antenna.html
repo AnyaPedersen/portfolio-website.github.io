@@ -5,144 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>01 Implantable Antenna Design Thesis — Anya Pedersen</title>
   <link href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,400;0,600;0,700;1,700&family=Barlow+Condensed:wght@700;800&display=swap" rel="stylesheet" />
-  <style>
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-    body {
-      font-family: 'Barlow', system-ui, sans-serif;
-      background: #2a2a2a;
-      color: #fff;
-      min-height: 100vh;
-      display: flex;
-      flex-direction: column;
-    }
-    /* NAV */
-    nav {
-      padding: 1rem 3rem;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-    }
-    nav a { text-decoration: none; color: rgba(255,255,255,0.5); font-size: 0.88rem; font-weight: 600; transition: color 0.15s; }
-    nav a:hover { color: #fff; }
-    nav .back::before { content: '← '; }
-    nav .name { color: rgba(255,255,255,0.5); font-weight: 700; font-size: 0.88rem; }
-    /* HEADER */
-    .page-header {
-      padding: 2.5rem 3rem 0;
-      max-width: 1000px;
-      margin: 0 auto;
-      width: 100%;
-    }
-    .header-top {
-      display: flex;
-      align-items: baseline;
-      gap: 1.5rem;
-      margin-bottom: 1rem;
-    }
-    .proj-num {
-      font-family: 'Barlow Condensed', sans-serif;
-      font-size: 5rem;
-      font-weight: 800;
-      color: #00d4e8;
-      line-height: 1;
-    }
-    .proj-title {
-      font-family: 'Barlow Condensed', sans-serif;
-      font-size: 2.4rem;
-      font-weight: 700;
-      line-height: 1.1;
-    }
-    .divider {
-      border: none;
-      border-top: 1.5px solid #00d4e8;
-      margin: 0.8rem 0 2rem;
-      opacity: 0.6;
-    }
-    /* MAIN */
-    main {
-      max-width: 1000px;
-      margin: 0 auto;
-      padding: 0 3rem 4rem;
-      flex: 1;
-      width: 100%;
-    }
-    .content-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 3rem;
-      align-items: start;
-    }
-    .content-grid.full { grid-template-columns: 1fr; }
-    .lead {
-      font-size: 1rem;
-      font-weight: 700;
-      line-height: 1.65;
-      margin-bottom: 1rem;
-    }
-    .body-text {
-      font-size: 0.95rem;
-      font-weight: 400;
-      line-height: 1.65;
-      opacity: 0.85;
-      margin-bottom: 0.8rem;
-    }
-    .section-heading {
-      font-family: 'Barlow Condensed', sans-serif;
-      font-size: 1rem;
-      font-weight: 700;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-      color: #00d4e8;
-      margin: 1.8rem 0 0.7rem;
-    }
-    .tags { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.5rem; }
-    .tag {
-      border: 1px solid rgba(0,212,232,0.5);
-      color: #00d4e8;
-      padding: 0.25rem 0.7rem;
-      border-radius: 4px;
-      font-size: 0.82rem;
-      font-weight: 600;
-    }
-    .img-placeholder {
-      background: #1e1e1e;
-      border: 1px solid rgba(255,255,255,0.1);
-      border-radius: 6px;
-      padding: 4rem 2rem;
-      text-align: center;
-      color: rgba(255,255,255,0.3);
-      font-size: 0.88rem;
-      margin-top: 0.5rem;
-    }
-    .img-caption {
-      font-style: italic;
-      font-weight: 700;
-      font-size: 0.85rem;
-      opacity: 0.6;
-      text-align: center;
-      margin-top: 0.5rem;
-    }
-    /* PAGE NAV */
-    .page-nav {
-      display: flex;
-      justify-content: space-between;
-      padding: 2rem 3rem;
-      border-top: 1px solid rgba(255,255,255,0.1);
-      max-width: 1000px;
-      margin: 0 auto;
-      width: 100%;
-    }
-    .page-nav a {
-      text-decoration: none;
-      color: rgba(255,255,255,0.5);
-      font-size: 0.88rem;
-      font-weight: 600;
-      transition: color 0.15s;
-    }
-    .page-nav a:hover { color: #fff; }
-    .page-nav .next::after { content: ' →'; }
-    .page-nav .prev::before { content: '← '; }
-  </style>
+  <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
 
@@ -179,9 +42,15 @@
     </div>
 
     <div>
+    <!--
       <div class="img-placeholder">[ Initial Antenna Design ]</div>
+    -->
+      <img class="img-landscape" src="./images/initial-antenna-design-diagram.png">
       <div class="img-caption">Initial Antenna Design</div>
+    <!--
       <div class="img-placeholder" style="margin-top:1.2rem">[ Final Antenna Design – PCB Trace ]</div>
+    -->
+      <img class="img-landscape" src="./images/antenna-design-2-kicad.png">
       <div class="img-caption">Final Antenna Design – PCB Trace</div>
     </div>
   </div>
