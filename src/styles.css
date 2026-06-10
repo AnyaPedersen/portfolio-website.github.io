@@ -1,7 +1,19 @@
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
+
+:root {
+  --cyan: #00e5ff;
+  --orange: #f7820d;
+  --teal-bg: #0d3d52;
+  --dark-bg: #1e1e2e;
+  --charcoal-bg: #2a2a3a;
+  --white: #ffffff;
+  --light-gray: #ccccdd;
+  --font: 'Segoe UI', Arial, sans-serif;
+}
+
 body {
-  font-family: 'Barlow', system-ui, sans-serif;
+  font-family:  var(--font);
   background: #2a2a2a;
   color: #fff;
   min-height: 100vh;
@@ -24,8 +36,8 @@ nav .name { color: rgba(255,255,255,0.5); font-weight: 700; font-size: 0.88rem; 
 /* HEADER */
 .page-header { padding: 2.5rem 3rem 0; max-width: 1000px; margin: 0 auto; width: 100%; }
 .header-top { display: flex; align-items: baseline; gap: 1.5rem; margin-bottom: 1rem; }
-.proj-num { font-family: 'Barlow Condensed', sans-serif; font-size: 5rem; font-weight: 800; color: #00d4e8; line-height: 1; }
-.proj-title { font-family: 'Barlow Condensed', sans-serif; font-size: 2.4rem; font-weight: 700; line-height: 1.1; }
+.proj-num { font-family: var(--font); font-size: 5rem; font-weight: 800; color: #00d4e8; line-height: 1; }
+.proj-title { font-family: var(--font); font-size: 2.4rem; font-weight: 700; line-height: 1.1; }
 .divider { border: none; border-top: 1.5px solid #00d4e8; margin: 0.8rem 0 2rem; opacity: 0.6; }
 
 /* MAIN */
@@ -34,7 +46,7 @@ main { max-width: 1000px; margin: 0 auto; padding: 0 3rem 4rem; flex: 1; width: 
 .content-grid.full { }
 .lead { font-size: 1rem; font-weight: 700; line-height: 1.65; margin-bottom: 1rem; }
 .body-text { font-size: 0.95rem; font-weight: 400; line-height: 1.65; opacity: 0.85; margin-bottom: 0.8rem; }
-.section-heading { font-family: 'Barlow Condensed', sans-serif; font-size: 1rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: #00d4e8; margin: 1.8rem 0 0.7rem; }
+.section-heading { font-family: var(--font), sans-serif; font-size: 1rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: #00d4e8; margin: 1.8rem 0 0.7rem; }
 
 /* TAGS */
 .tags { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.5rem; }

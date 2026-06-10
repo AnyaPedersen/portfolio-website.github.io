@@ -141,6 +141,8 @@ nav a:hover {
   text-transform: uppercase;
   color: var(--orange);
   margin-bottom: 8px;
+  width: 100%;
+  max-width: 900px;
 }
 
 .section-title {
@@ -151,6 +153,8 @@ nav a:hover {
   font-weight: 700;
   color: var(--white);
   margin-bottom: 48px;
+  width: 100%;
+  max-width: 900px;
 }
 
 .section-title::before {
@@ -163,6 +167,9 @@ nav a:hover {
 #projects {
   background: var(--teal-bg);
   padding: 80px 10vw;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
 }
 
 .projects-grid {
@@ -170,6 +177,7 @@ nav a:hover {
   grid-template-columns: 1fr;
   gap: 32px;
   max-width: 660px;
+  width: 100%;
 }
 
 .project-item {
@@ -217,12 +225,17 @@ nav a:hover {
 #about {
   background: var(--charcoal-bg);
   padding: 80px 10vw;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
 }
 
 .about-layout {
   display: flex;
   gap: 60px;
   align-items: flex-start;
+  width: 100%;
+  max-width: 900px;
 }
 
 .profile-img {
@@ -230,6 +243,7 @@ nav a:hover {
   flex-shrink: 0;
   border-radius: 0px;
   display: block;
+  margin: 0 auto;
   padding-bottom: 20px;
 }
 
@@ -306,12 +320,18 @@ nav a:hover {
 #coursework {
   background: var(--dark-bg);
   padding: 80px 10vw;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
 }
 
 /* ── WRITING ── */
 #writing {
   background: var(--charcoal-bg);
   padding: 80px 10vw;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
 }
 
 .list-grid {
@@ -319,6 +339,7 @@ nav a:hover {
   grid-template-columns: 1fr;
   gap: 28px;
   max-width: 660px;
+  width: 100%;
 }
 
 .list-item h3 {
