@@ -65,7 +65,7 @@ nav a:hover {
   inset: 0;
   background:
     linear-gradient(to bottom, rgba(0,0,0,0.45) 0%, rgba(0,0,0,0.3) 100%),
-    url('https://images.unsplash.com/photo-1535813547-3d95c669a37e?w=1600&auto=format&fit=crop')
+    url('assets/images/mountain.jpg')
     center/cover no-repeat;
 }
 
@@ -217,6 +217,25 @@ nav a:hover {
 #about {
   background: var(--charcoal-bg);
   padding: 80px 10vw;
+}
+
+.about-layout {
+  display: flex;
+  gap: 60px;
+  align-items: flex-start;
+}
+
+.profile-img {
+  width: 400px;
+  flex-shrink: 0;
+  border-radius: 0px;
+  display: block;
+  padding-bottom: 20px;
+}
+
+@media (max-width: 700px) {
+  .about-layout { flex-direction: column; }
+  .profile-img { width: 100%; max-width: 300px; }
 }
 
 .about-grid {
