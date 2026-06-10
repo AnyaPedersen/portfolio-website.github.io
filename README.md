@@ -1,2 +1,8 @@
 # portfolio-website
-Portfolio website repository created in 2026.
+
+Hello,
+
+Please view my website by opening index.html.
+
+Regards,
+Anya Pedersen
